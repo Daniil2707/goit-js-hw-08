@@ -87,7 +87,7 @@ gallery.innerHTML = markup;
 gallery.addEventListener('click', e => {
   e.preventDefault();
 
-  if (e.target !== e.currentTarget) {
+  if (e.target.tagName === 'IMG') {
     const newImage = e.target.getAttribute('data-source');
 
     const instance = basicLightbox.create(`
